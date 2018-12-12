@@ -28,7 +28,7 @@
 >ARCORE의 Agumented Image를 이용해서 특정 이미지(옷,신발,인테리어소품을 상징하는 이미지)를 마커로 설정하여 해당하는 AR오브젝트를 마커  위에 생성시킨다.
 
  
-옷, 신발 : 마커위에 AR 오브젝트를 생성하여 해당 제품의 전체전인 모습을 확인할 수 있다. 
+옷, 신발 : 마커위에 AR 오브젝트를 생성하여 해당 제품의 전체적인 모습을 확인할 수 있다. 
 > https://www.youtube.com/watch?v=6p2qWnk5HyM
 https://www.youtube.com/watch?v=WjN3CSXF9x0
 
