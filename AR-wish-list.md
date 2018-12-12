@@ -25,7 +25,7 @@
 https://www.youtube.com/watch?v=WjN3CSXF9x0
 
  
- 인테리어 소품 : ARcore의 기능인 평면을 인식하여 AR오브젝트를 생성하여
+ 인테리어 소품(조명, 화분) : ARcore의 기능인 평면을 인식하여 AR오브젝트를 생성하여
  원하는 위치에 소품을 생성하고 인테리어 소품을 주변 환경과 어울리는지 
  크기와 배치를  실제 구매하지 않더라도 확인할 수 있다.
 >https://www.youtube.com/watch?v=vDNzTasuYEw
