@@ -9,6 +9,9 @@
 >
 
 ARCORE의 Agumented Image를 이용해서 특정 이미지(옷,신발,인테리어소품을 상징하는 이미지)를 마커로 설정하여 해당하는 AR오브젝트를 마커  위에 생성시킨다.
+
+![](https://github.com/minb234/CapStoneDesign/blob/master/AR wish list(유저 시나리오).png?raw=true)
+
  
 옷, 신발 :  사용자가 마커의  정해진 위치에 발을 올려두면 실제로 신발을 신은 듯한 느낌을 줄 수 있다.
 > https://www.youtube.com/watch?v=6p2qWnk5HyM
