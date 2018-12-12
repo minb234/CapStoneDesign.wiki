@@ -1,0 +1,19 @@
+
+
+
+# AR wish list app
+
+
+##### **1.  유저시나리오**
+
+>
+
+ARCORE의 Agumented Image를 이용해서 특정 이미지(옷,신발,인테리어소품을 상징하는 이미지)를 마커로 설정하여 해당하는 AR오브젝트를 마커  위에 생성시킨다.
+ 
+옷, 신발 :  사용자가 마커의  정해진 위치에 발을 올려두면 실제로 신발을 신은 듯한 느낌을 줄 수 있다.
+> https://www.youtube.com/watch?v=6p2qWnk5HyM
+ 
+ 인테리어 소품 : ARcore의 기능인 평면을 인식하여 AR오브젝트를 생성하여
+ 원하는 위치에 소품을 생성하고 인테리어 소품을 주변 환경과 어울리는지 
+ 크기와 배치를  실제 구매하지 않더라도 확인할 수 있다.
+>https://www.youtube.com/watch?v=vDNzTasuYEw
