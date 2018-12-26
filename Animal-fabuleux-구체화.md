@@ -5,9 +5,12 @@
 **육성** –힘, 체력, 방어을 각각 100으로 지정하고 총 합이 150인 능력치를 달성하면 성체로 업그레이드가 된다.
 성체가 되면 고유의 스킬을 사용할 수 있다.
 캐릭터마다 시작 스텟을 다르게 한다.
-히드라 - 공격이 높다.
-해태     - 체력이 높다.
-유니콘 - 방어가 높다.
+히드라 - 공격이 높다. (https://ko.wowhead.com/npc=86879/%EC%83%88%EB%81%BC-%ED%9E%88%EB%93%9C%EB%9D%BC#screenshots:id=463328)
+
+
+해태     - 체력이 높다.(https://www.hungryapp.co.kr/bbs/game_goh_charDetail.php?idx=1314)
+
+유니콘 - 방어가 높다.(https://kor.pngtree.com/freepng/hand-drawn-unicorn-decorations_3374495.html)
 
 ![enter image description here](https://github.com/minb234/CapStoneDesign/blob/master/png/%EC%BA%A1%EC%B2%98.PNG?raw=true)
 
