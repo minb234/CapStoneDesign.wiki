@@ -1,0 +1,9 @@
+# Animal fabuleux 진행과정
+
+
+#### **2018년 12월 30일** -- baby unicorn   by.김 지윤
+![enter image description here](https://github.com/minb234/CapStoneDesign/blob/master/png/a.PNG?raw=true)
+-------------------------------------------------------
+#### **2019년 1월 2일**  -- baby hydra, adult hydra  by. 김 지윤
+![enter image description here](https://github.com/minb234/CapStoneDesign/blob/master/png/hydra%20%281%29.PNG?raw=true)
+![enter image description here](https://github.com/minb234/CapStoneDesign/blob/master/png/hydra%20%282%29.PNG?raw=true)
