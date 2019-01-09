@@ -43,7 +43,7 @@
 
 캐릭터를 선택하면 알을 깨면서 캐릭터가 태어나는 모습을 보여준다.
 
-![enter image description here](https://github.com/minb234/CapStoneDesign/blob/master/png/%EC%BA%A1%EC%B2%98.PNG?raw=true)
+![enter image description here](https://github.com/minb234/CapStoneDesign/blob/master/png/ardragon.jpg?raw=true)
 
 4. 캐릭터에 시간을 투자해 자신만의 스타일을 입혀 육성
 => 훈련 시스템(과녁 게임, 공놀이 게임, 장애물 넘기)을 통해 원하는 스탯을 올릴 수 있다.
