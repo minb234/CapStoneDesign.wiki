@@ -2,5 +2,5 @@
 >made by kanghunsung <br/>
 
 This is my video (Kang Han Sung) <br/>
-[watchTheVideo_interPackageAsset](https://www.youtube.com/watch?v=LLMkU04z0fY) <br/>
-[wathchTheVideo CustomAsset](https://www.youtube.com/watch?v=EonWnqsa-LI) <br/>
+[watchTheVideo_internalPackageAsset](https://www.youtube.com/watch?v=LLMkU04z0fY) <br/>
+[wathchTheVideo_CustomAsset](https://www.youtube.com/watch?v=EonWnqsa-LI) <br/>
