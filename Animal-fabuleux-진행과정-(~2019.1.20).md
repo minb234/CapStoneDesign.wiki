@@ -10,3 +10,6 @@
 
 #### **2019년 1월 8일**  -- 렌더링  by. 김 지윤
 [3d max 영상](https://blog.naver.com/yunyy8/221437233918)
+
+#### **2019년 1월 15일**  -- baby 해태  by. 김 지윤
+![](https://github.com/minb234/CapStoneDesign/blob/master/png/ht_bebe.PNG?raw=true)
