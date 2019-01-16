@@ -13,3 +13,6 @@
 
 #### **2019년 1월 15일**  -- baby 해태  by. 김 지윤
 ![](https://github.com/minb234/CapStoneDesign/blob/master/png/ht_bebe.PNG?raw=true)
+
+#### **2019년 1월 16일**  -- baby 해태  by. 김 지윤
+![](https://github.com/minb234/CapStoneDesign/blob/master/png/ht_ad.PNG?raw=true)
